@@ -1,0 +1,5 @@
+{
+  "name": "ChronoSync - Global Timezone Converter",
+  "description": "A high-precision, SEO-optimized timezone converter supporting accurate IANA timezone database lookups, daylight saving adjustments, and shareable dynamic links.",
+  "requestFramePermissions": []
+}
